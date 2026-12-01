@@ -57,7 +57,7 @@ Innan du kan scanna QR-koder behöver du en tangentbordsapp på din telefon.
 
 [Du hittar appen här](https://www.socketmobile.com/readers-accessories/product-families/socketcam/get-started)
 
-_Notera: den här appen är inte en eMarketeer-produkt. Andra "QR code keyboard"-appar finns tillgängliga. Till exempel_ [_den här appen_](https://play.google.com/store/apps/details?id=com.nikosoft.nikokeyboard) _för Android och_ [_den här appen_](https://apps.apple.com/us/app/scankey-qr-ocr-nfc-keyboard/id1356206918) _för iPhone._
+_Notera: den här appen är inte en eMarketeer-produkt. Andra "QR code keyboard"-appar finns tillgängliga. Till exempel_ [_den här appen_](https://play.google.com/store/apps/details?id=com.nikosoft.nikokeyboard) _för Android och_ [_den här appen_](https://apps.apple.com/us/app/scan-input-keyboard/id1628040438) _för iPhone._
 
 När du installerar appen läggs ett nytt tangentbord till på din telefon. Det fungerar som ett vanligt tangentbord men kan också scanna streckkoder.
 

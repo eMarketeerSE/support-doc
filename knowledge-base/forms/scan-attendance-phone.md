@@ -57,7 +57,7 @@ Before you can scan QR codes you need a keyboard app on your phone.
 
 [You find the app here](https://www.socketmobile.com/readers-accessories/product-families/socketcam/get-started)
 
-_Note: this app is not an eMarketeer product. Other "QR code keyboard" apps are available. For example,_ [_this app_](https://play.google.com/store/apps/details?id=com.nikosoft.nikokeyboard) _for Android and_ [_this app_](https://apps.apple.com/us/app/scankey-qr-ocr-nfc-keyboard/id1356206918) _for iPhone._
+_Note: this app is not an eMarketeer product. Other "QR code keyboard" apps are available. For example,_ [_this app_](https://play.google.com/store/apps/details?id=com.nikosoft.nikokeyboard) _for Android and_ [_this app_](https://apps.apple.com/us/app/scan-input-keyboard/id1628040438) _for iPhone._
 
 Installing the app adds a new keyboard to your phone. It works like a normal keyboard but can also scan barcodes.
 
