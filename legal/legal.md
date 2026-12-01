@@ -18,7 +18,7 @@ Pick a document below, or use the navigation on the left.
     </tr>
     <tr>
       <td><strong>Data Processing Agreement (DPA)</strong></td>
-      <td><a href="scc.md">Open</a></td>
+      <td><a href="dpa.md">Open</a></td>
     </tr>
     <tr>
       <td><strong>End User License Agreement (EULA)</strong></td>

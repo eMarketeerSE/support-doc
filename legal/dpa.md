@@ -60,7 +60,7 @@ The Clauses shall not exempt the data processor from obligations to which the da
 
 #### 2.1
 
-The data controller is responsible for ensuring that the processing of personal data takes place in compliance with the GDPR (see Article 24 GDPR), the applicable EU or Member State[\[1\]](scc.md#_ftn1) data protection provisions and the Clauses.
+The data controller is responsible for ensuring that the processing of personal data takes place in compliance with the GDPR (see Article 24 GDPR), the applicable EU or Member State[\[1\]](dpa.md#_ftn1) data protection provisions and the Clauses.
 
 #### 2.2
 
@@ -458,4 +458,4 @@ In the event of breach of this Data Processing Agreement, or a breach of obligat
 
 Claims from one party due to the other party’s non-compliance with the Data Processing Agreement shall be subject to the same limitations as in the TOS. In assessing whether the limitation in the TOS is reached, claims under this Data Processing Agreement and the TOS shall be viewed in conjunction, and the limitation in the TOS shall be viewed as a total limitation.
 
-[\[1\]](scc.md#_ftnref1) References to ”Member States” made throughout the Clauses shall be understood as references to “EEA Member States”.
+[\[1\]](dpa.md#_ftnref1) References to ”Member States” made throughout the Clauses shall be understood as references to “EEA Member States”.

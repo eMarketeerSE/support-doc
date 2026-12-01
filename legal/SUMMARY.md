@@ -2,7 +2,7 @@
 
 * [Let’s Talk Legal](legal.md "Legal")
 * [Terms of Service (TOS)](terms-of-service.md)
-* [Data Processing Agreement (DPA)](scc.md)
+* [Data Processing Agreement (DPA)](dpa.md)
 * [End User License Agreement (EULA)](end-user-license-agreement-eula.md)
 * [Acceptable Use Policy (AUP)](acceptable-use-policy.md)
 * [Governance, Risk and Compliance](governance-risk-and-compliance.md)
