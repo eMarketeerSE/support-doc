@@ -70,7 +70,7 @@ Get the web URL for the "Event Barcode Scan" form in your eMarketeer campaign an
 To scan a badge:
 
 1. Tap the text field in the form so the keyboard opens. Switch to the new keyboard with QR scan.
-2. Tap the barcode scan icon (top right). Your camera opens — scan the barcode.
+2. Tap the scan button on the left, above the keyboard. Your camera opens — scan the barcode.
 3. The form submits automatically and shows the contact details of the scanned person.
 4. After a few seconds the screen returns to scan another person. Repeat from step 1.
 

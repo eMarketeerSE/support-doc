@@ -70,7 +70,7 @@ Hämta webb-URL:en för formuläret "Event Barcode Scan" i din eMarketeer-kampan
 För att scanna en bricka:
 
 1. Tryck på textfältet i formuläret så att tangentbordet öppnas. Växla till det nya tangentbordet med QR-scan.
-2. Tryck på ikonen för streckkodsscanning (uppe till höger). Kameran öppnas — scanna streckkoden.
+2. Tryck på scanningsknappen till vänster ovanför tangentbordet. Kameran öppnas — scanna streckkoden.
 3. Formuläret skickas in automatiskt och visar kontaktuppgifterna för den scannade personen.
 4. Efter några sekunder återgår skärmen till att scanna en annan person. Upprepa från steg 1.
 
