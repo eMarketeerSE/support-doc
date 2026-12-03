@@ -131,7 +131,8 @@ Fliken Lead ser olika ut beroende på om kontakten är ett lead ännu.
 * **Leadsteg.** Klicka på ett steg för att flytta leadet dit.
 * **Tid i steget och lead score.** Hur länge leadet har varit i sitt nuvarande steg, och dess lead score.
 * **Assigned to.** Säljanvändaren som leadet är tilldelat.
-* **Mark as lost**, **Hide lead** och **Remove from lead board** styr leadets plats på tavlan.
+* **Mark as lost** och **Hide lead** styr leadets plats på tavlan. Bara säljanvändare ser dem.
+* **Remove from lead board** tar bort kontakten från Lead Board. Alla användare kan göra det.
 
 För att arbeta med leads, till exempel tilldela dem, markera dem som förlorade eller dölja dem, behöver du en licens för Sales User. Se [Användarkonton](../../documentation/accounts-auth/user-accounts.md).
 * **Stage history.** En tidslinje över hur leadet har rört sig genom stegen.
