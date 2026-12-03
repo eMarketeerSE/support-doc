@@ -59,11 +59,13 @@ Du behöver minst 20 tillgängliga AI-krediter för att starta ett AI-verktyg. H
 
 Din plan innehåller ett antal gratis AI-krediter varje månad. Hur många beror på din plan.
 
+{% hint style="info" %}
+Gratiskvoten gäller bara AI-krediter. Planerna innehåller inga gratis SMS-krediter, så du köper alla dina SMS-krediter.
+{% endhint %}
+
 * Gratiskvoten används alltid först. Krediter du har köpt används först när månadens gratiskvot är slut.
 * Gratiskvoten återställs vid midnatt, svensk tid, den 1:a varje månad. Det gäller både månads- och årsplaner.
 * Oanvända gratiskrediter förs inte över till nästa månad.
-
-Planerna innehåller inga gratis SMS-krediter, så du köper alla dina SMS-krediter.
 
 Efter gratiskvoten använder eMarketeer de AI-krediter som går ut först. Det spelar ingen roll om du har köpt dem eller fått dem av eMarketeer.
 

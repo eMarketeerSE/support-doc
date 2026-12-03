@@ -59,11 +59,13 @@ You need at least 20 AI credits available to start an AI tool. With fewer, the t
 
 Your plan includes a number of free AI credits each month. The amount depends on your plan.
 
+{% hint style="info" %}
+The free quota only applies to AI credits. Plans don't include free SMS credits, so you buy all your SMS credits.
+{% endhint %}
+
 * The free quota is always used first. Credits you've bought are only used once this month's free quota runs out.
 * The free quota resets at midnight, Swedish time, on the 1st of every month. This applies to monthly and yearly plans alike.
 * Unused free credits don't carry over to the next month.
-
-Plans don't include free SMS credits, so you buy all your SMS credits.
 
 After the free quota, eMarketeer uses the AI credits that expire soonest. It makes no difference whether you bought them or eMarketeer granted them to you.
 
