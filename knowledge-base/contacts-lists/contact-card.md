@@ -131,7 +131,8 @@ The Lead tab looks different depending on whether the contact is a lead yet.
 * **Lead stages.** Click a stage to move the lead to it.
 * **In stage and lead score.** How long the lead has been in its current stage, and its lead score.
 * **Assigned to.** The sales user the lead is assigned to.
-* **Mark as lost**, **Hide lead** and **Remove from lead board** control the lead's place on the board.
+* **Mark as lost** and **Hide lead** control the lead's place on the board. Only sales users see them.
+* **Remove from lead board** takes the contact off the Lead Board. Every user can do this.
 
 To work with leads, for example to assign them, mark them as lost or hide them, you need a Sales User license. See [User accounts](../../documentation/accounts-auth/user-accounts.md).
 * **Stage history.** A timeline of how the lead has moved through the stages.
