@@ -380,7 +380,7 @@ The Subscription Fee is determined by the Customer’s selected Contact tier. Ea
 
 #### 16.6 Upgrades and Downgrades
 
-Upgrades (Tier, Contacts, Users, Add-Ons, Credit Packs) must be ordered in writing by an authorized representative and are binding on issuance. Upgraded Subscription Fees are payable from the confirmation date, prorated for the remainder of the Billing Interval. Downgrades require 90 days' written notice before Contract Period end and take effect at the start of the next Contract Period. Downgrading may result in loss of content, features, or data capacity; eMarketeer assumes no responsibility for such loss.
+Upgrades (Tier, Contacts, Users, Add-Ons, Credit Packs) must be ordered in writing by an authorized representative and are binding on issuance. Upgraded Subscription Fees are payable from the confirmation date, prorated for the remainder of the Billing Interval. Downgrades require 60 days' written notice before Contract Period end and take effect at the start of the next Contract Period. Downgrading may result in loss of content, features, or data capacity; eMarketeer assumes no responsibility for such loss.
 
 #### 16.7 Billing Interval and Invoicing
 
