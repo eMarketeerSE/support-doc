@@ -127,6 +127,7 @@
   * [Log out of eMarketeer](knowledge-base/account-admin/log-out.md)
   * [SMS Sender ID](knowledge-base/account-admin/sms.md)
   * [Subscriptions](knowledge-base/account-admin/subscriptions.md)
+  * [Credits](knowledge-base/account-admin/credits.md)
 
 ## References
 

@@ -37,5 +37,9 @@ log-out.md
 {% content-ref url="sms.md" %}
 sms.md
 {% endcontent-ref %}
+
+{% content-ref url="credits.md" %}
+credits.md
+{% endcontent-ref %}
 {% endcolumn %}
 {% endcolumns %}
