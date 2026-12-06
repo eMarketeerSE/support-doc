@@ -51,8 +51,6 @@ Ange den domän du vill autentisera (till exempel `yourdomain.com`) i fältet **
 Den nya domänen visas i listan med statusen Pending, och dialogen Authenticate Domain öppnas automatiskt. Den listar de DNS-poster som ska läggas till: DKIM (obligatorisk), DMARC och MAIL FROM. Lägg till dem i din DNS. Om du inte har åtkomst till företagets DNS — ofta är det IT-avdelningen som äger den — klickar du på **Click here to generate an email** längst ned i dialogen för att skicka posterna till ansvarig person. Det öppnar ett nytt mejl i ditt e-postprogram med posterna redan ifyllda.
 
 <div align="left" data-with-frame="true"><img src="../../.gitbook/assets/authorize-email-domain-domain-authenticate-failing-dkim-only.png" alt="Dialogen Authenticate Domain med DNS-posterna DKIM, DMARC och MAIL FROM, ännu inte verifierade"></div>
-
-<div align="left" data-with-frame="true"><img src="../../.gitbook/assets/authorize-email-domain-generate-email-to-it.png" alt="Nytt mejl i e-postprogrammet med DNS-posterna ifyllda, öppnat från dialogen Authenticate Domain"></div>
 {% endstep %}
 
 {% step %}
