@@ -8,7 +8,21 @@ description: >-
 
 Den här guiden visar hur du lägger till en preheader i ett e-postmeddelande i eMarketeer.
 
-Videon täcker hur du lägger till en preheader i e-postmeddelanden byggda från äldre mallar. För nyare mallar hittar du preheadern i e-postinställningssektionen.
+## Lägg till en preheader i e-postredigeraren
+
+1. Öppna e-postmeddelandet i e-postredigeraren.
+2. Klicka på fliken **Inställningar** i redigerarens verktygsfält.
+3. Under **E-postinställningar** skriver du din text i **Förhandstext (valfritt)**.
+4. Om du vill lägga till ett kontaktfält, till exempel kontaktens förnamn, klickar du på personanpassningsikonen i slutet av fältet.
+5. Spara e-postmeddelandet.
+
+Räknaren under fältet visar hur många tecken du har använt. De flesta inkorgar kortar preheadern efter cirka 90 tecken, så sätt de viktigaste orden först. Preheadern kan ha högst 255 tecken.
+
+Preheadern visas inte i själva e-postmeddelandet, bara i inkorgen. Om du lämnar fältet tomt visar inkorgen den första texten i e-postmeddelandet i stället.
+
+## Lägg till en preheader i äldre mallar
+
+Videon visar hur du lägger till en preheader i e-postmeddelanden byggda från äldre mallar.
 
 {% embed url="https://www.youtube.com/watch?v=XN8TcivLJu4" %}
 
