@@ -67,7 +67,7 @@ Once the records are in place, open the domain's Authenticate Domain dialog agai
 {% step %}
 ### Confirm authentication
 
-If the records are correct, each record gets a green check mark in the Status column and the domain status changes to Authenticated. If something is wrong, the failing record keeps its red cross. If eMarketeer cannot verify the records within 72 hours, the domain shows Failed: click **Restart Validation** to try again.
+If the DKIM records are correct, the dialog closes and the domain status changes to Authenticated. Open the dialog again to see a green check mark on each correct record. If DKIM is wrong, the dialog stays open and DKIM shows a red cross. A failing DMARC or MAIL FROM record shows a blue info icon, and does not stop your sending. If eMarketeer cannot verify the records within 72 hours, the domain shows Failed: click **Restart Validation** to try again.
 
 <div data-with-frame="true" align="left"><img src="../../.gitbook/assets/authorize-email-domain-domain-authenticate-records.png" alt="Authenticate Domain dialog with green check marks on all records"></div>
 

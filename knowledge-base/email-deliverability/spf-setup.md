@@ -23,15 +23,15 @@ You do not need to add eMarketeer to the SPF record of your main domain. Keep th
 ### How to set it up
 
 1. Go to [Email Domain settings](https://app.emarketeer.com/account/settings?section=domains) in your eMarketeer account (admin access required).
-2. Click **Check authentication** for the domain.
+2. Click **Check Authentication** for the domain, or **Authenticate** if it is not authenticated yet.
 3. Find the MAIL FROM records in the dialog. The TXT record is the SPF record.
 4. In your DNS provider's control panel, add the TXT record on `feedback.yourdomain.com` with the value the dialog shows. Example: `v=spf1 include:amazonses.com ~all`
 5. Save the DNS changes and wait for propagation (up to 48 hours).
-6. Click **Authenticate** in the dialog. The MAIL FROM records get a green check mark when they are correct.
+6. Click **Authenticate** in the dialog. Then open the dialog again: each MAIL FROM record that is correct shows a green check mark.
 
-The record can also reach `amazonses.com` through another include. eMarketeer follows the includes, as receiving servers do.
+The record can also reach `amazonses.com` through another include. eMarketeer follows nested includes.
 
-A missing MAIL FROM record does not stop your sending. eMarketeer sends you a Domain Configuration Recommendation notification instead.
+A missing MAIL FROM record does not stop your sending. eMarketeer can send you a Domain Configuration Recommendation notification instead.
 
 If you don't manage DNS yourself, click **Click here to generate an email** in the dialog to send the records to the person who does.
 

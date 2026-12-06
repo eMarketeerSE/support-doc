@@ -32,7 +32,7 @@ Problems that stop something from working. Most of them go to every user in the 
 |---|---|
 | LinkedIn integration issue detected | The LinkedIn integration fails. The notification includes the reason. |
 | Facebook connection expired, Facebook integration issue, Facebook page access expired, Facebook webhook authentication failed | The Facebook connection expires, the integration fails, page access expires or webhook authentication fails. |
-| Domain Verification Failed – Email Sending Not Working | The daily check finds that the DKIM record of one of your [email domains](../knowledge-base/email-deliverability/authorize-email-domain.md) fails. |
+| Domain Verification Failed – Email Sending Not Working | The daily check finds that the DKIM record of one of your [email domains](../knowledge-base/email-deliverability/authorize-email-domain.md) fails, or that the domain's verification stopped. |
 | Email Sending Disabled | eMarketeer pauses email sending for the account, for example because of too many bounces or spam complaints. See [Automatic send pause](email-sms/automatic-send-pause.md). |
 | Email Reputation Warning | Bounces or spam complaints from your sends are getting close to the level where email sending is paused. |
 | SMS sendout stopped — out of credits, SMS sendout stopped — subscription not active | An SMS sendout stops because the account has run out of SMS credits, or because the subscription isn't active. Sent to administrators. Other users get the same message under Informational notifications. |

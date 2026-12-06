@@ -64,7 +64,7 @@ När posterna är på plats öppnar du domänens dialog Authenticate Domain igen
 {% step %}
 ### Bekräfta autentiseringen
 
-Om posterna är korrekta får varje post en grön bock i kolumnen Status och domänens status ändras till Authenticated. Om något är fel behåller posten som misslyckas sitt röda kryss. Om eMarketeer inte kan verifiera posterna inom 72 timmar visas domänen som Failed: klicka på **Restart Validation** för att försöka igen.
+Om DKIM-posterna är korrekta stängs dialogen och domänens status ändras till Authenticated. Öppna dialogen igen för att se en grön bock på varje korrekt post. Om DKIM är fel är dialogen kvar och DKIM visar ett rött kryss. En DMARC- eller MAIL FROM-post som misslyckas visar en blå informationsikon och stoppar inte dina utskick. Om eMarketeer inte kan verifiera posterna inom 72 timmar visas domänen som Failed: klicka på **Restart Validation** för att försöka igen.
 
 <div align="left" data-with-frame="true"><img src="../../.gitbook/assets/authorize-email-domain-domain-authenticate-records.png" alt="Dialogen Authenticate Domain med gröna bockar vid alla poster"></div>
 
