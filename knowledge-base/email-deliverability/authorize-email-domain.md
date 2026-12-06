@@ -51,7 +51,7 @@ Enter the domain you want to authorize (for example, `yourdomain.com`) in the **
 {% step %}
 ### Add DNS records
 
-The new domain appears in the list with the status Pending, and the Authenticate Domain dialog opens automatically. It lists the DNS records to add: DKIM and SPF (mandatory), DMARC, and MAIL FROM. Add them to your DNS. If you do not have access to your company's DNS — often the IT department owns it — click **Click here to generate an email** at the bottom of the dialog to send the records to the person in charge. This opens a new email in your email program with the records already filled in.
+The new domain appears in the list with the status Pending, and the Authenticate Domain dialog opens automatically. It lists the DNS records to add: DKIM (mandatory), DMARC, and MAIL FROM. Add them to your DNS. If you do not have access to your company's DNS — often the IT department owns it — click **Click here to generate an email** at the bottom of the dialog to send the records to the person in charge. This opens a new email in your email program with the records already filled in.
 
 <div data-with-frame="true" align="left"><img src="../../.gitbook/assets/authorize-email-domain-domain-authenticate-failing.png" alt="Authenticate Domain dialog listing the DKIM, SPF, DMARC and MAIL FROM records, not yet verified"></div>
 

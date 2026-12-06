@@ -32,7 +32,7 @@ Problem som gör att något slutar fungera. De flesta skickas till alla använda
 |---|---|
 | LinkedIn integration issue detected | LinkedIn-integrationen slutar fungera. Notisen innehåller orsaken. |
 | Facebook connection expired, Facebook integration issue, Facebook page access expired, Facebook webhook authentication failed | Facebook-anslutningen går ut, integrationen slutar fungera, sidåtkomsten går ut eller webhook-autentiseringen misslyckas. |
-| Domain Verification Failed – Email Sending Not Working | Den dagliga kontrollen visar att DKIM- eller SPF-posten för en av dina [e-postdomäner](../knowledge-base/email-deliverability/authorize-email-domain.md) inte fungerar. |
+| Domain Verification Failed – Email Sending Not Working | Den dagliga kontrollen visar att DKIM-posten för en av dina [e-postdomäner](../knowledge-base/email-deliverability/authorize-email-domain.md) inte fungerar. |
 | Email Sending Disabled | eMarketeer pausar e-postutskicken för kontot, till exempel på grund av för många studsar eller spamklagomål. Se [Automatisk pausning av utskick](email-sms/automatic-send-pause.md). |
 | Email Reputation Warning | Studsar eller spamklagomål från dina utskick närmar sig nivån där e-postutskicken pausas. |
 | SMS sendout stopped — out of credits, SMS sendout stopped — subscription not active | Ett SMS-utskick stoppas eftersom kontot har slut på SMS-krediter eller eftersom prenumerationen inte är aktiv. Skickas till administratörer. Andra användare får samma meddelande under Informational notifications. |
@@ -49,7 +49,7 @@ Statusuppdateringar, rekommendationer och notiser om dina [krediter](../knowledg
 |---|---|
 | LinkedIn integration recovered | LinkedIn-integrationen fungerar igen. |
 | Facebook connection restored | Facebook-anslutningen fungerar igen. |
-| Domain Configuration Recommendation | En e-postdomän saknar bara sin DMARC- eller MAIL FROM-post. |
+| Domain Configuration Recommendation | DMARC- eller MAIL FROM-posten för en e-postdomän saknas eller fungerar inte. |
 | Email delivery issue | Du skickar från en e-postdomän som inte är verifierad för utskick. Skickas en gång per domän. |
 | Email Sending Restored | E-postutskicken är påslagna igen för kontot. |
 | Email Reputation Recovered | Studsar och spamklagomål är tillbaka på en normal nivå. |
