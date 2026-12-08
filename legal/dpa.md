@@ -430,7 +430,7 @@ The data processor shall insofar as this is possible – within the scope and th
 
 #### C.4. Storage period/erasure procedures
 
-Personal data is stored until a contact is deleted, or 1 month after termination of contract after which all the personal data for the account is automatically erased by the data processor. AI feature prompts and outputs are not retained by the sub-processor (Amazon Bedrock) and are not used for model training. eMarketeer stores AI Assistant conversations for 7 days to provide and support the feature, and then deletes them. Backup copies are erased automatically within 90 days.
+Personal data is stored until a contact is deleted, or 1 month after termination of contract after which all the personal data for the account is automatically erased by the data processor. The sub-processor (Amazon Bedrock) may keep AI feature prompts and outputs for a limited time only to detect abuse. It does not share them with model providers or use them for model training. eMarketeer stores AI Assistant conversations for 7 days to provide and support the feature, and then deletes them. Backup copies are erased automatically within 90 days.
 
 #### C.5. Processing location
 
