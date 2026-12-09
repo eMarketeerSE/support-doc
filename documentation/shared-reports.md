@@ -31,3 +31,7 @@ A form component report adds two more options:
 
 * **Hide fields** — leave specific fields and contact data (first name, last name, company, email, phone number, and so on) out of the published report.
 * **Expires** — set a date when the shared report stops being available.
+
+{% hint style="warning" %}
+Shared report links now use a new, more secure format. Links you copied before 8 December 2026 stop working on 1 March 2027. Copy the report's new link in the Shared Reports view, and replace the old link wherever you've posted or sent it.
+{% endhint %}

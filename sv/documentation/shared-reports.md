@@ -31,3 +31,7 @@ En komponentrapport för ett formulär har två alternativ till:
 
 * **Hide fields** — utelämna specifika fält och kontaktdata (förnamn, efternamn, företag, e-post, telefonnummer och så vidare) från den publicerade rapporten.
 * **Expires** — sätt ett datum då den delade rapporten slutar vara tillgänglig.
+
+{% hint style="warning" %}
+Delade rapportlänkar har nu ett nytt, säkrare format. Länkar som du kopierade före den 8 december 2026 slutar fungera den 1 mars 2027. Kopiera rapportens nya länk i vyn Shared Reports och byt ut den gamla länken överallt där du har publicerat eller skickat den.
+{% endhint %}
