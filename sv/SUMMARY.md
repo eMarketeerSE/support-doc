@@ -38,6 +38,7 @@
     * [Formuläreditor: UI-översikt](documentation/forms/ui-overview.md)
     * [Förgreningslogik i formulär](knowledge-base/forms/form-branching-logic.md)
     * [Så här skapar du ett quiz](knowledge-base/forms/how-to-create-a-quiz.md)
+    * [Formulärrapporter](knowledge-base/forms/form-reports.md)
     * [Så tar du bort ett formulärsvar](knowledge-base/forms/how-to-delete-a-form-answer.md)
     * [Styla ditt formulär](documentation/forms/styling-your-form.md)
   * [Formulär (Legacy)](knowledge-base/forms/legacy.md)

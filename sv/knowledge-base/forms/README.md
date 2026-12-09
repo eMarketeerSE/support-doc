@@ -73,5 +73,9 @@ Formulärinlämningar registreras som kontaktaktivitet. Varje formulär ger dig 
 {% content-ref url="how-to-create-a-quiz.md" %}
 [how-to-create-a-quiz.md](how-to-create-a-quiz.md)
 {% endcontent-ref %}
+
+{% content-ref url="form-reports.md" %}
+[form-reports.md](form-reports.md)
+{% endcontent-ref %}
 {% endcolumn %}
 {% endcolumns %}

@@ -38,6 +38,7 @@
     * [Form editor: UI overview](documentation/forms/ui-overview.md)
     * [Form branching logic](knowledge-base/forms/form-branching-logic.md)
     * [How to create a quiz](knowledge-base/forms/how-to-create-a-quiz.md)
+    * [Form reports](knowledge-base/forms/form-reports.md)
     * [How to delete a form answer](knowledge-base/forms/how-to-delete-a-form-answer.md)
     * [Styling your form](documentation/forms/styling-your-form.md)
   * [Forms (Legacy)](knowledge-base/forms/legacy.md)

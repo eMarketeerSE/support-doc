@@ -73,5 +73,9 @@ Form submissions are recorded as contact activity. Every form gives you a report
 {% content-ref url="how-to-create-a-quiz.md" %}
 [how-to-create-a-quiz.md](how-to-create-a-quiz.md)
 {% endcontent-ref %}
+
+{% content-ref url="form-reports.md" %}
+[form-reports.md](form-reports.md)
+{% endcontent-ref %}
 {% endcolumn %}
 {% endcolumns %}
