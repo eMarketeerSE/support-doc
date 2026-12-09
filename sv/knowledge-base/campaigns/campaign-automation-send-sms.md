@@ -18,6 +18,8 @@ Automatiseringen Send SMS är en [kampanjautomatisering](campaign-automations.md
 
 SMS:et måste redan finnas. Du kan inte skapa ett SMS från automatiseringen.
 
+Automatiseringen skickar SMS:et som marknadsföring, så det når bara kontakter som ditt kontos samtyckesinställningar tillåter, precis som ett manuellt SMS-utskick.
+
 ## Utlösare
 
 Välj den komponent och händelse som kör automatiseringen under **When this happens**. Se [Välj utlösare](campaign-automations.md#valj-utlosare).

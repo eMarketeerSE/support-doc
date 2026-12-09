@@ -18,6 +18,8 @@ The Send SMS automation is a [campaign automation](campaign-automations.md) that
 
 The SMS must already exist. You can't create an SMS from the automation.
 
+The automation sends the SMS as marketing, so it only reaches contacts that the consent settings of your account allow, as a manual SMS send does.
+
 ## Trigger
 
 Choose the component and event that run the automation under **When this happens**. See [Choose the trigger](campaign-automations.md#choose-the-trigger).
