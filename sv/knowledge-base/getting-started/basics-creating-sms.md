@@ -71,9 +71,14 @@ När du klickat på **Create** öppnas redigeraren. Du skriver meddelandet i rut
 Panelen till vänster innehåller resten av inställningarna:
 
 * **Sender ID** — namnet på avsändaren som visas på mottagarens telefon. Standard är `eMarketeer`. Du kan begära ett eget Sender ID — se [den här artikeln](../../documentation/email-sms/sender-id.md).
+* **SMS type** — avgör vilka kontakter som kan få SMS:et. Välj en typ innan du skickar.
+  * **Marketing** — SMS:et följer kontots samtyckesinställningar. Kontakter som har återkallat sitt samtycke till marknadsföring får det inte.
+  * **Transactional** — SMS:et skickas oavsett marknadsföringssamtycke. Använd det bara när kontakten verkligen behöver informationen, till exempel en bekräftelse.
+
+  Typen gäller överallt där SMS:et skickas: i utskicksguiden, i automatiseringar och i Journeys.
 * **Test send** — skicka SMS:et till ditt eget mobilnummer för att se hur det ser ut när det kommer fram. Länkar i test-SMS fungerar inte — skicka SMS:et på vanligt sätt om du behöver testa länkar.
 
-<div align="left" data-with-frame="true"><img src="../../.gitbook/assets/basics-creating-sms-editor.png" alt="SMS-redigeraren med infogningsverktyg, Sender ID och testskick till vänster, meddelanderutan med teckenräkning i mitten och en telefonförhandsvisning till höger"></div>
+<div align="left" data-with-frame="true"><img src="../../.gitbook/assets/basics-creating-sms-editor-sms-type.png" alt="SMS-redigeraren med infogningsverktyg, Sender ID, SMS type och testskick till vänster, meddelanderutan i mitten och en telefonförhandsvisning"></div>
 {% endstep %}
 
 {% step %}
@@ -94,6 +99,8 @@ Klicka på **Done editing** för att spara dina ändringar.
 ### Skicka ditt SMS
 
 Att skicka en SMS fungerar i stort sett som att skicka en e-post och har många av samma alternativ. Se [Så här skickar du en e-post](basics-send-email.md) för en fullständig genomgång.
+
+Utskicksguiden visar den SMS-typ du valde. Om du vill ändra den öppnar du SMS:et i redigeraren.
 
 Telefonnummer måste innehålla landskod och följa [standardformat](../../documentation/email-sms/mobile-number-validation.md) innan du skickar. Till exempel: `+46701231231`.
 {% endstep %}

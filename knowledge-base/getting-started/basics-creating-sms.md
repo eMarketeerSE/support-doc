@@ -69,9 +69,14 @@ After you click **Create**, the editor opens. You write the message in the **Mes
 The left panel holds the rest of the settings:
 
 * **Sender ID** — the name of the sender as shown on the recipient's phone. The default is `eMarketeer`. You can request a custom Sender ID — see [this article](../../documentation/email-sms/sender-id.md).
+* **SMS type** — decides which contacts can receive the SMS. Choose a type before you send.
+  * **Marketing** — the SMS follows your account's consent settings. Contacts who have withdrawn their marketing consent don't get it.
+  * **Transactional** — the SMS is sent regardless of marketing consent. Use it only when the contact truly needs the information, such as a confirmation.
+
+  The type applies wherever the SMS is sent: the send wizard, automations and Journeys.
 * **Test send** — send the SMS to your own mobile phone number to see how it looks on arrival. Links in a test SMS do not work — send the SMS the normal way if you need to test links.
 
-<div align="left" data-with-frame="true"><img src="../../.gitbook/assets/basics-creating-sms-editor.png" alt="SMS editor with insert tools, Sender ID and test send on the left, the message box with character counts in the middle, and a phone preview on the right"></div>
+<div align="left" data-with-frame="true"><img src="../../.gitbook/assets/basics-creating-sms-editor-sms-type.png" alt="SMS editor with insert tools, Sender ID, SMS type and test send on the left, the message box in the middle, and a phone preview"></div>
 {% endstep %}
 
 {% step %}
@@ -92,6 +97,8 @@ Click **Done editing** to save your changes.
 ### Send your SMS
 
 Sending an SMS works much like sending an email and has many of the same options. See [How to send an email](basics-send-email.md) for the full walkthrough.
+
+The send wizard shows the SMS type you chose. To change it, open the SMS in the editor.
 
 Phone numbers must include the country code and follow [standard formatting](../../documentation/email-sms/mobile-number-validation.md) before you send. For example: `+46701231231`.
 {% endstep %}
