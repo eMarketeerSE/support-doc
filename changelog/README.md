@@ -23,6 +23,90 @@ layout:
 # Product updates
 
 {% updates format="full" %}
+{% update date="2026-12-11" tags="feature,improvement,fix" %}
+## Updates since the November release
+
+New features, improvements and fixes released after the November 16 release. All of them are live.
+
+### SMS
+
+* Every SMS has an **SMS type**, **Marketing** or **Transactional**, that you choose in the SMS editor. A Marketing SMS follows your account's consent settings. A Transactional SMS is sent regardless of marketing consent. The type applies in the send wizard, automations and Journeys. See [Creating your first SMS](https://app.gitbook.com/s/0ywqCs3au1x0DqPhEJTR/getting-started/campaign-basics/basics-creating-sms).
+
+### Forms
+
+* The Spreadsheet tab of a form report shows where each answer came from: the traffic source, marketing source, campaign and source detail. The columns are included in the export. See [Form reports](https://app.gitbook.com/s/0ywqCs3au1x0DqPhEJTR/guides/guides/forms/form-reports).
+* Images you upload to a form are saved in a hidden folder in **Files**. Large images no longer stop a form from being saved.
+
+### Reports
+
+* Shared report links use a new, more secure format. Links you copied before 8 December 2026 stop working on 1 March 2027. Copy the report's new link in the Shared Reports view, and replace the old link wherever you've posted or sent it. See [Shared reports](https://app.gitbook.com/s/0ywqCs3au1x0DqPhEJTR/references/references/shared-reports).
+* Clicks from more email security scanners, such as Hornetsecurity, are recognized as automated and left out of click counts. Scanner clicks counted before the fix were removed from email reports and contact activity.
+* The device chart in the email report counts every opener. Opens from devices it can't identify count as **Other**, so the total matches the number of opened emails.
+* In the Operational Report, the **Scheduled** tab of **Recent Sendouts** lists each scheduled email once, instead of once per contact waiting in an automation.
+
+### Contacts
+
+* When several contacts share an email address, every part of eMarketeer now picks the same contact. See [How contacts are matched](https://app.gitbook.com/s/0ywqCs3au1x0DqPhEJTR/guides/contacts-lists/how-contacts-are-matched).
+* When a question in a Meta (Facebook) lead form has the same name as a custom contact card field, the answer is saved to that field.
+* Contact counts in the contact list load much faster on large accounts.
+
+### Email
+
+* Quick send in the send wizard takes at most five addresses and respects your contact limit.
+* If your contacts' legal basis can't be verified against your CRM, the sendout is stopped instead of sent.
+
+### SuperOffice
+
+* In **Add to project**, project member functions are shown in folders when your SuperOffice function list uses groups.
+* Contacts that a SuperOffice signal creates in eMarketeer get their legal basis from SuperOffice.
+* Companies that a Journey creates in SuperOffice get the contact's country.
+
+### Account and security
+
+* If a company you belong to requires MFA, the MFA switch in **My Profile** is locked, and a line next to it names the company. See [Multi-factor authentication](https://app.gitbook.com/s/0ywqCs3au1x0DqPhEJTR/references/references/accounts-auth/multi-factor-authentication).
+* Only users with the Developer role can create, edit or delete component templates.
+* On the contact card's Lead tab, only sales users see **Mark as lost** and **Hide lead**.
+* **Create User** tells you why a user can't be created, for example when a user with that email address already exists.
+* In dark mode (beta), the notification inbox follows the dark theme.
+
+### Notable fixes
+
+* Links in emails built through the Campaigns API no longer lead to an error page.
+* A from address with capital letters in the domain, such as `info@Example.com`, is accepted when the domain is authenticated.
+* Fixed an issue where **Required** on contact field questions in a form was in some cases not saved.
+* Fixed an issue where "Set interest" automations did not update SuperOffice.
+* Consent sync and contact export work again for SuperOffice on-premise installations whose firewall allows only 54.155.30.167.
+
+<details>
+<summary>Journeys</summary>
+
+* A Journey's in-progress count goes down when you remove contacts from it.
+* Pausing and reactivating a Journey no longer raises the **Done** count on wait steps.
+* Journeys with steps that use a form answer condition can be activated again.
+* The **Add to SuperOffice project** step works when no project member function is set.
+* SuperOffice steps in a Journey update the SuperOffice person the contact is linked to, not another person with the same email address.
+
+</details>
+
+<details>
+<summary>SuperOffice and CRM</summary>
+
+* Updating a person in SuperOffice no longer writes the country code into the **County** field.
+* The automation log shows the right result for SuperOffice automations. Failed actions are no longer reported as successful, and successful actions are no longer reported as failed.
+* **Notify salesperson** in the new automation editor has the activity type list again.
+
+</details>
+
+<details>
+<summary>Email and forms</summary>
+
+* **Subscription category** in the email editor is a list of your categories again, instead of a text field.
+* Opening a Mobile App page in the page editor no longer logs you out.
+* Country values with several words, such as `united_states_of_america`, are saved to the contact when a form is submitted.
+
+</details>
+{% endupdate %}
+
 {% update date="2026-11-16" tags="new-release,feature,improvement,fix" %}
 ## November release
 
