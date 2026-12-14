@@ -30,9 +30,7 @@ Follow these steps after you or your administrator enables MFA on your account. 
 
 ### 1. Go to the eMarketeer login page
 
-Type your username and password. If you or your account administrator requested MFA, an "Activate MFA" button appears. Click it.
-
-.png>)
+Type your username and password. If you or your account administrator requested MFA, the setup starts right after the password.
 
 ### 2. Set up the app
 

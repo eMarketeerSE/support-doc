@@ -34,6 +34,8 @@ Visit figures per page start on 2 October 2026. They also need the web tracker o
 
 Disconnect eMarketeer in your assistant's settings, then connect again. See [Connect Claude to eMarketeer](connect-claude.md) or [Connect ChatGPT to eMarketeer](connect-chatgpt.md).
 
+If your account requires multi-factor authentication and you have not set it up, the connector stops working. Log in to eMarketeer in a browser, set up multi-factor authentication, then connect again. See [Multi-factor authentication](../accounts-auth/multi-factor-authentication.md).
+
 ## Still stuck
 
 Contact eMarketeer support. Tell us which assistant you used, when it happened, which account you asked about and what you asked.

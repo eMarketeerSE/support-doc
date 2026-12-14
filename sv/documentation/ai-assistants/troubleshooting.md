@@ -34,6 +34,8 @@ Besökssiffror per sida finns från och med den 2 oktober 2026. De kräver ocks�
 
 Koppla från eMarketeer i assistentens inställningar och anslut sedan igen. Se [Koppla Claude till eMarketeer](connect-claude.md) eller [Koppla ChatGPT till eMarketeer](connect-chatgpt.md).
 
+Om ditt konto kräver multifaktorautentisering (MFA) och du inte har installerat den slutar kopplingen fungera. Logga in i eMarketeer i en webbläsare, installera MFA och anslut sedan igen. Se [Multi-factor authentication](../accounts-auth/multi-factor-authentication.md).
+
 ## Fortfarande problem
 
 Kontakta eMarketeers support. Berätta vilken assistent du använde, när det hände, vilket konto du frågade om och vad du frågade.

@@ -30,7 +30,11 @@ Administrator privileges are required.
 1. In eMarketeer, go to **Account settings** and open **User Accounts**.
 2. Enable the option to enforce MFA for all users.
 
-When enforced, every user is prompted to complete MFA setup on their next sign-in.
+When enforced, every user who logs in with an email address and password sets up MFA at their next login. The setup starts right after the password. MFA then stays on for that user in every account they belong to.
+
+Users who log in through SuperOffice or Microsoft are not asked. Their identity provider handles MFA.
+
+A connected AI assistant, such as Claude or ChatGPT, stops working for a user who has not set up MFA. The user logs in to eMarketeer in a browser, sets up MFA and connects the assistant again.
 
 ## Reset MFA for a user
 
