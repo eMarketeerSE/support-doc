@@ -38,9 +38,7 @@ Follow these steps after you or your admin has enabled MFA on your account. You 
 {% step %}
 ### Go to the eMarketeer login page
 
-Enter your username and password. If your account requires MFA, the **Select account** screen shows an **Activate MFA** button. Click it.
-
-<div align="left" data-with-frame="true"><img src="../../.gitbook/assets/user-accounts-mfa-activate.png" alt="Select account screen saying the account requires Multi Factor Authentication, with the Activate MFA button"></div>
+Enter your username and password. If your account requires MFA, the setup starts right after the password.
 {% endstep %}
 
 {% step %}

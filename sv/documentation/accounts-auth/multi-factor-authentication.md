@@ -30,11 +30,11 @@ Administratörsbehörighet krävs.
 1. Gå till **Account settings** i eMarketeer och öppna **User Accounts**.
 2. Aktivera alternativet att framtvinga MFA för alla användare.
 
-När det är framtvingat installerar varje användare som loggar in med e-postadress och lösenord MFA vid sin nästa inloggning. Installationen startar direkt efter lösenordet. MFA förblir sedan aktiverat för den användaren i alla konton som användaren tillhör.
+När det är framtvingat konfigurerar varje användare som loggar in med e-postadress och lösenord MFA vid sin nästa inloggning. Konfigurationen startar direkt efter lösenordet. MFA förblir sedan aktiverat för den användaren i alla konton som användaren tillhör.
 
-Användare som loggar in via SuperOffice eller Microsoft får ingen fråga. Deras identitetsleverantör hanterar MFA.
+Användare som loggar in via SuperOffice eller Microsoft ombeds inte att konfigurera MFA. Deras identitetsleverantör hanterar MFA.
 
-En ansluten AI-assistent, till exempel Claude eller ChatGPT, slutar fungera för en användare som inte har installerat MFA. Användaren loggar in i eMarketeer i en webbläsare, installerar MFA och ansluter assistenten igen.
+En ansluten AI-assistent, till exempel Claude eller ChatGPT, slutar fungera för en användare som inte har konfigurerat MFA. Användaren loggar in i eMarketeer i en webbläsare, konfigurerar MFA och ansluter assistenten igen.
 
 ## Återställ MFA för en användare
 

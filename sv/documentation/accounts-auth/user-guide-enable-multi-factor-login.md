@@ -24,7 +24,9 @@ Följ dessa steg efter att du eller din administratör har aktiverat MFA på dit
 
 ### 1. Gå till eMarketeers inloggningssida
 
-Skriv ditt användarnamn och lösenord. Om du eller din kontoadministratör har begärt MFA startar installationen direkt efter lösenordet.
+Skriv ditt användarnamn och lösenord. Om du eller din kontoadministratör har begärt MFA visas knappen "Activate MFA". Klicka på den.
+
+<div data-with-frame="true" align="left"><img src="../../.gitbook/assets/Ska_CC_88rmavbild-2020-11-18-kl.-12.38.47-1.png" alt="eMarketeers inloggningsskärm med knappen Activate MFA"></div>
 
 ### 2. Konfigurera appen
 
