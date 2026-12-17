@@ -27,7 +27,7 @@ Om **Blockering av e-post och SMS** under **Kontoinställningar › Regelefterle
 
 Ett marknadsföringsmeddelande från den nya e-postredigeraren måste ha en avregistreringslänk. Utan den skickar automatiseringen det inte.
 
-Välj **Transactional email** för att skicka e-postmeddelandet oavsett marknadsföringssamtycke och avregistreringar. Ogiltiga adresser och blockerade domäner hoppas fortfarande över. Använd det bara för meddelanden som kontakten behöver, till exempel en bekräftelse eller ett kvitto, inte för marknadsföring. Se [Transaktionella utskick](../../documentation/email-sms/transactional-sendouts.md).
+Välj **Transactional email** för att skicka e-postmeddelandet oavsett marknadsföringssamtycke och avregistreringar. Adresser som är markerade som ej levererbara och blockerade domäner hoppas fortfarande över. Använd det bara för meddelanden som kontakten behöver, till exempel en bekräftelse eller ett kvitto, inte för marknadsföring. Se [Transaktionella utskick](../../documentation/email-sms/transactional-sendouts.md).
 
 Om e-postmeddelandet är skapat i den nya e-postredigeraren och markerat som transaktionellt där, är **Transactional email** vald och låst. Texten under den säger att e-postmeddelandet alltid skickas som transaktionellt.
 
