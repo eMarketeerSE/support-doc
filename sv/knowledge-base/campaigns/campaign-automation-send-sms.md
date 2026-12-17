@@ -18,7 +18,7 @@ Automatiseringen Send SMS är en [kampanjautomatisering](campaign-automations.md
 
 SMS:et måste redan finnas. Du kan inte skapa ett SMS från automatiseringen.
 
-Automatiseringen skickar SMS:et med den [SMS type](../getting-started/basics-creating-sms.md) som är vald i SMS-redigeraren. Ett **Marketing**-SMS skickas aldrig till kontakter som har återkallat sitt marknadsföringssamtycke. Om **Samtyckesinställningar** under **Kontoinställningar › Regelefterlevnad** kräver samtycke får kontakter utan marknadsföringssamtycke det inte heller. Ett **Transactional**-SMS skickas oavsett marknadsföringssamtycke. När samtycket stoppar ett SMS visar kontaktens historik `SMS '<name>' was not sent: no marketing consent`.
+Automatiseringen skickar SMS:et med den [SMS type](../getting-started/basics-creating-sms.md) som är vald i SMS-redigeraren. Ett **Marketing**-SMS skickas aldrig till kontakter som har återkallat sitt marknadsföringssamtycke. Om **Blockering av e-post och SMS** under **Kontoinställningar › Regelefterlevnad** kräver samtycke får kontakter utan marknadsföringssamtycke det inte heller. Ett **Transactional**-SMS skickas oavsett marknadsföringssamtycke. När samtycket stoppar ett SMS visar kontaktens historik `SMS '<name>' was not sent: no marketing consent`.
 
 ## Utlösare
 

@@ -25,6 +25,10 @@ Du hittar inställningen i panelen **Consent** i steg 2, [**Send Options**](emai
 
 <div align="left" data-with-frame="true"><img src="../../.gitbook/assets/transactional-sendouts-send-consent-settings.png" alt="Panelen Consent med alternativen Marketing sendout och Transactional"></div>
 
+## Skicka ett meddelande från en kampanjautomatisering
+
+Välj **Transactional email** i [Send email-automationen](../../knowledge-base/campaigns/campaign-automation-send-email.md). Automatiseringen skickar då e-postmeddelandet oavsett marknadsföringssamtycke. Se [Marknadsföring eller transaktionellt](../../knowledge-base/campaigns/campaign-automation-send-email.md#marknadsforing-eller-transaktionellt).
+
 ## Skicka ett meddelande i en Journey
 
 När du lägger till steget "Send email" i en Journey har du också möjlighet att ignorera samtycke genom att välja "transactional email".

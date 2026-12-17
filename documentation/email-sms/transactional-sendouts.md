@@ -25,6 +25,10 @@ You see this setting in the **Consent** panel on step 2, [**Send Options**](emai
 
 <div data-with-frame="true" align="left"><img src="../../.gitbook/assets/transactional-sendouts-send-consent-settings.png" alt="Consent panel with the Marketing sendout and Transactional options"></div>
 
+## Sending an email from a campaign automation
+
+In the [Send email automation](../../knowledge-base/campaigns/campaign-automation-send-email.md), select **Transactional email**. The automation then sends the email regardless of marketing consent. See [Marketing or transactional](../../knowledge-base/campaigns/campaign-automation-send-email.md#marketing-or-transactional).
+
 ## Sending an email in a Journey
 
 When you add the "Send email" step in a Journey, you also have the option to ignore consent by choosing "transactional email".
