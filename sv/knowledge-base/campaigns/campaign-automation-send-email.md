@@ -13,10 +13,19 @@ Automatiseringen Send email är en [kampanjautomatisering](campaign-automations.
 
 * **Name** — ett namn för automatiseringen, som visas i kampanjens lista **Automation rules**.
 * **Select E-Mail to send** — välj det e-postmeddelande som ska skickas.
+* **Transactional email** — inte vald som standard. Välj den för att skicka e-postmeddelandet som transaktionellt. Se [Marknadsföring eller transaktionellt](#marknadsforing-eller-transaktionellt).
 * **Delay action** — hur länge det ska dröja efter utlösaren innan meddelandet skickas. Ange ett tal och välj en enhet, till exempel timmar.
 * **Do only once per contact** — valt som standard, så att automatiseringen körs högst en gång för varje kontakt.
 
 E-postmeddelandet måste redan finnas. Du kan inte skapa ett e-postmeddelande från automatiseringen.
+
+## Marknadsföring eller transaktionellt
+
+Som standard skickar automatiseringen e-postmeddelandet som marknadsföring. Ett marknadsföringsmeddelande skickas aldrig till kontakter som har avregistrerat sig eller återkallat sitt marknadsföringssamtycke. Om **Samtyckesinställningar** under **Kontoinställningar › Regelefterlevnad** kräver samtycke får kontakter utan marknadsföringssamtycke det inte heller.
+
+Välj **Transactional email** för att skicka e-postmeddelandet oavsett marknadsföringssamtycke och avregistreringar. Använd det bara för meddelanden som kontakten behöver, till exempel en bekräftelse eller ett kvitto, inte för marknadsföring.
+
+Om e-postmeddelandet är skapat i den nya e-postredigeraren och markerat som transaktionellt där, är **Transactional email** vald och låst. Texten under den säger att e-postmeddelandet alltid skickas som transaktionellt.
 
 ## Utlösare
 
