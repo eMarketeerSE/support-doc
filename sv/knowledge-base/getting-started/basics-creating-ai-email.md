@@ -1,5 +1,4 @@
 ---
-hidden: true
 description: >-
   Skapa en e-post i den nya e-postredigeraren. Låt eMMa, eMarketeers
   AI-assistent, skriva den utifrån en kort beskrivning, eller bygg den själv av
@@ -33,7 +32,7 @@ Den här guiden visar hur du skapar en e-post i den nya e-postredigeraren och l�
 Den nya redigeraren bygger e-posten av färdiga block i ditt varumärkes färger, typsnitt och logotyp. eMMa kan skriva e-posten utifrån några rader, en webbsida eller en fil, eller så bygger du den själv.
 
 {% hint style="info" %}
-AI-e-post är i beta. Om du inte ser **AI Email (Beta)** under **Add component** är ditt konto inte med i betan än.
+AI-e-post är i beta. Om du inte ser **AI Email (Beta)** under **Add Component** är ditt konto inte med i betan än.
 {% endhint %}
 
 ## Innan du börjar
@@ -46,9 +45,9 @@ AI-e-post är i beta. Om du inte ser **AI Email (Beta)** under **Add component**
 {% step %}
 ### Lägg till en AI-e-post i kampanjen
 
-Klicka på **Add component** på kampanjsidan och sedan på **AI Email (Beta)**. Dialogen **New AI email (Beta)** öppnas.
+Klicka på **Add Component** på kampanjsidan och sedan på **AI Email (Beta)**. Dialogen **New AI email (Beta)** öppnas.
 
-<div data-with-frame="true" align="left"><img src="../../.gitbook/assets/basics-creating-ai-email-placeholder.png" alt="Menyn Add component på kampanjsidan med AI Email (Beta)"></div>
+<div data-with-frame="true" align="left"><img src="../../.gitbook/assets/basics-creating-ai-email-add-component.png" alt="Menyn Add Component på kampanjsidan med AI Email (Beta) markerad"></div>
 {% endstep %}
 
 {% step %}
@@ -56,10 +55,11 @@ Klicka på **Add component** på kampanjsidan och sedan på **AI Email (Beta)**.
 
 * **Email name:** ett namn som hjälper dig att hitta e-posten senare. Dina kontakter ser det inte.
 * **Brand:** varumärket vars färger, typsnitt och logotyp e-posten använder. Ditt standardvarumärke är förvalt.
+* **Start from:** **Blank email**, eller någon av varumärkets e-postmallar om det har några.
 * **Tell eMMa about it:** några rader om vad e-posten ska säga. Du kan också klistra in en länk till en webbsida, så läser eMMa sidans text och bilder.
 * **+**: lägg till upp till tre filer som eMMa kan läsa, till exempel en PDF, en Word- eller Excel-fil eller en bild. Varje fil kan vara upp till 3,5 MB.
 
-<div data-with-frame="true" align="left"><img src="../../.gitbook/assets/basics-creating-ai-email-placeholder.png" alt="Dialogen New AI email (Beta) med ett e-postnamn, ett varumärke, en kort beskrivning till eMMa och en bifogad fil"></div>
+<div data-with-frame="true" align="left"><img src="../../.gitbook/assets/basics-creating-ai-email-new-dialog.png" alt="Dialogen New AI email (Beta) med ett e-postnamn, ett varumärke, Start from inställt på Blank email och en beskrivning till eMMa med en länk till ett blogginlägg"></div>
 
 Välj sedan hur du vill börja:
 
@@ -74,7 +74,7 @@ Redigeraren öppnas, och eMMa arbetar i chatten till höger. E-posten visas när
 
 Ladda inte om sidan medan eMMa skriver. Om du gör det förblir e-posten tom, och krediterna används ändå.
 
-<div data-with-frame="true" align="left"><img src="../../.gitbook/assets/basics-creating-ai-email-placeholder.png" alt="E-postredigeraren med blockbiblioteket till vänster, e-posten som eMMa skrev i mitten och eMMa-chatten till höger"></div>
+<div data-with-frame="true" align="left"><img src="../../.gitbook/assets/basics-creating-ai-email-editor.png" alt="E-postredigeraren med blockbiblioteket till vänster, e-posten som eMMa skrev i mitten och eMMa-chatten till höger"></div>
 {% endstep %}
 
 {% step %}
@@ -90,7 +90,7 @@ Om du vill ändra ett block själv klickar du på det i e-posten. Blockets fält
 
 Om du vill att eMMa ändrar e-posten skriver du vad du vill i **Ask eMMa…**, till exempel "Gör inledningen kortare". Om ett block är markerat ändrar eMMa bara det blocket. Stäng meddelandet ovanför chattrutan om du vill att hon ska arbeta med hela e-posten igen. Varje meddelande till eMMa använder AI-krediter.
 
-<div data-with-frame="true" align="left"><img src="../../.gitbook/assets/basics-creating-ai-email-placeholder.png" alt="Ett markerat block med sina fält till vänster och ett meddelande i eMMa-chatten om att hennes ändringar gäller det blocket"></div>
+<div data-with-frame="true" align="left"><img src="../../.gitbook/assets/basics-creating-ai-email-block-selected.png" alt="Ett markerat block med sina fält till vänster och ett meddelande i eMMa-chatten om att hennes ändringar gäller det blocket"></div>
 
 Färger och typsnitt kommer från varumärket. Om du vill ändra dem redigerar du varumärket under **Brands**, eller väljer ett annat varumärke på fliken **Styles**.
 {% endstep %}
@@ -101,11 +101,25 @@ Färger och typsnitt kommer från varumärket. Om du vill ändra dem redigerar d
 Klicka på fliken **Settings** ovanför e-posten och fyll i:
 
 * **Subject line:** krävs innan du kan testa eller skicka e-posten.
+* **Preheader (optional):** den korta text som de flesta inkorgar visar efter ämnesraden.
 * **From name** och **From address:** välj domänen bland dina godkända e-postdomäner. Se [Lägg till e-postdomän](../email-deliverability/authorize-email-domain.md).
-* **Email type:** en **Marketing**-e-post följer dina kontakters samtycke till marknadsföring. En **Transactional**-e-post skickas oavsett samtycke till marknadsföring.
-* **Valfritt:** **Preheader**, **Reply-to address**, **Subscription category** och **Language**. Language anger språket för de texter som eMarketeer lägger till i e-posten, till exempel avregistreringslänken.
 
-<div data-with-frame="true" align="left"><img src="../../.gitbook/assets/basics-creating-ai-email-placeholder.png" alt="Fliken Settings med ämnesrad, avsändare, e-posttyp och övriga e-postinställningar"></div>
+<div data-with-frame="true" align="left"><img src="../../.gitbook/assets/basics-creating-ai-email-settings-sender.png" alt="Email Settings med ämnesrad, preheader, avsändarnamn och avsändaradress"></div>
+
+{% hint style="info" %}
+eMMa kan föreslå en ämnesrad och en preheader. Be henne i chatten, till exempel "Föreslå en ämnesrad och en preheader för den här e-posten".
+{% endhint %}
+
+* **Reply-to address (optional):** svar går till den här adressen i stället för till avsändaradressen.
+* **Email type:** en **Marketing**-e-post följer dina kontakters samtycke till marknadsföring. En **Transactional**-e-post skickas oavsett samtycke till marknadsföring.
+* **Subscription category:** låter kontakter som avregistrerar sig lämna en kategori i stället för all marknadsförings-e-post. Standard är **No category**.
+* **Language:** språket för de texter som eMarketeer lägger till i e-posten, till exempel **Unsubscribe** i sidfoten.
+
+<div data-with-frame="true" align="left"><img src="../../.gitbook/assets/basics-creating-ai-email-settings-type.png" alt="Email Settings med svarsadress, e-posttyp inställd på Marketing, prenumerationskategori och språk"></div>
+
+* **Instructions to eMMa (valfritt):** regler som eMMa följer varje gång hon skriver eller ändrar den här e-posten, till exempel "Använd en lekfull ton. Använd aldrig emojis."
+
+<div data-with-frame="true" align="left"><img src="../../.gitbook/assets/basics-creating-ai-email-settings-emma-instructions.png" alt="Fältet Instructions to eMMa i Email Settings"></div>
 
 Klicka på **Save**.
 {% endstep %}

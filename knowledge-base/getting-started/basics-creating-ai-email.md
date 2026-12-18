@@ -1,5 +1,4 @@
 ---
-hidden: true
 description: >-
   Create an email in the new email editor. Let eMMa, eMarketeer's AI assistant,
   write it from a short brief, or build it yourself from blocks in your brand's
@@ -33,7 +32,7 @@ This guide shows you how to create an email in the new email editor and let eMMa
 The new editor builds the email from ready-made blocks in your brand's colours, fonts and logo. eMMa can write the email from a few lines, a web page or a file, or you can build it yourself.
 
 {% hint style="info" %}
-AI email is in beta. If you don't see **AI Email (Beta)** under **Add component**, your account isn't part of the beta yet.
+AI email is in beta. If you don't see **AI Email (Beta)** under **Add Component**, your account isn't part of the beta yet.
 {% endhint %}
 
 ## Before you start
@@ -46,9 +45,9 @@ AI email is in beta. If you don't see **AI Email (Beta)** under **Add component*
 {% step %}
 ### Add an AI email to the campaign
 
-On the campaign page, click **Add component**, then **AI Email (Beta)**. The **New AI email (Beta)** dialog opens.
+On the campaign page, click **Add Component**, then **AI Email (Beta)**. The **New AI email (Beta)** dialog opens.
 
-<div data-with-frame="true" align="left"><img src="../../.gitbook/assets/basics-creating-ai-email-placeholder.png" alt="Add component menu on the campaign page with AI Email (Beta)"></div>
+<div data-with-frame="true" align="left"><img src="../../.gitbook/assets/basics-creating-ai-email-add-component.png" alt="Add Component menu on the campaign page with AI Email (Beta) boxed"></div>
 {% endstep %}
 
 {% step %}
@@ -56,10 +55,11 @@ On the campaign page, click **Add component**, then **AI Email (Beta)**. The **N
 
 * **Email name:** a name that helps you find the email later. Your contacts don't see it.
 * **Brand:** the brand whose colours, fonts and logo the email uses. Your default brand is preselected.
+* **Start from:** **Blank email**, or one of the brand's email templates if it has any.
 * **Tell eMMa about it:** a few lines about what the email should say. You can also paste a link to a web page, and eMMa reads its text and images.
 * **+**: add up to three files for eMMa to read, such as a PDF, a Word or Excel file, or an image. Each file can be up to 3.5 MB.
 
-<div data-with-frame="true" align="left"><img src="../../.gitbook/assets/basics-creating-ai-email-placeholder.png" alt="New AI email (Beta) dialog with an email name, a brand, a short brief for eMMa and an attached file"></div>
+<div data-with-frame="true" align="left"><img src="../../.gitbook/assets/basics-creating-ai-email-new-dialog.png" alt="New AI email (Beta) dialog with an email name, a brand, Start from set to Blank email, and a brief for eMMa with a link to a blog post"></div>
 
 Then choose how to start:
 
@@ -74,7 +74,7 @@ The editor opens, and eMMa works in the chat on the right. The email appears whe
 
 Don't reload the page while eMMa writes. If you do, the email stays empty and the credits are still used.
 
-<div data-with-frame="true" align="left"><img src="../../.gitbook/assets/basics-creating-ai-email-placeholder.png" alt="The email editor with the block library on the left, the email eMMa wrote in the middle and the eMMa chat on the right"></div>
+<div data-with-frame="true" align="left"><img src="../../.gitbook/assets/basics-creating-ai-email-editor.png" alt="The email editor with the block library on the left, the email eMMa wrote in the middle and the eMMa chat on the right"></div>
 {% endstep %}
 
 {% step %}
@@ -90,7 +90,7 @@ To change a block yourself, click it in the email. Its fields open on the left, 
 
 To let eMMa change the email, type what you want in **Ask eMMa…**, for example "Make the intro shorter". If a block is selected, eMMa changes only that block. To let her work on the whole email again, close the note above the chat box. Every message to eMMa uses AI credits.
 
-<div data-with-frame="true" align="left"><img src="../../.gitbook/assets/basics-creating-ai-email-placeholder.png" alt="A selected block with its fields on the left and a note in the eMMa chat that her changes apply to that block"></div>
+<div data-with-frame="true" align="left"><img src="../../.gitbook/assets/basics-creating-ai-email-block-selected.png" alt="A selected block with its fields on the left and a note in the eMMa chat that her changes apply to that block"></div>
 
 Colours and fonts come from the brand. To change them, edit the brand under **Brands**, or pick another brand on the **Styles** tab.
 {% endstep %}
@@ -101,11 +101,25 @@ Colours and fonts come from the brand. To change them, edit the brand under **Br
 Click the **Settings** tab above the email and fill in:
 
 * **Subject line:** required before you can test or send the email.
+* **Preheader (optional):** the short text most inboxes show after the subject line.
 * **From name** and **From address:** pick the domain from your authorized email domains. See [Add Email domain](../email-deliverability/authorize-email-domain.md).
-* **Email type:** a **Marketing** email follows your contacts' marketing consent. A **Transactional** email is sent regardless of marketing consent.
-* **Optional:** **Preheader**, **Reply-to address**, **Subscription category**, and **Language**. Language sets the language of the texts eMarketeer adds to the email, such as the unsubscribe link.
 
-<div data-with-frame="true" align="left"><img src="../../.gitbook/assets/basics-creating-ai-email-placeholder.png" alt="The Settings tab with subject line, sender, email type and the other email settings"></div>
+<div data-with-frame="true" align="left"><img src="../../.gitbook/assets/basics-creating-ai-email-settings-sender.png" alt="Email Settings with the subject line, preheader, from name and from address"></div>
+
+{% hint style="info" %}
+eMMa can suggest a subject line and preheader. Ask her in the chat, for example "Suggest a subject line and preheader for this email".
+{% endhint %}
+
+* **Reply-to address (optional):** replies go to this address instead of the from address.
+* **Email type:** a **Marketing** email follows your contacts' marketing consent. A **Transactional** email is sent regardless of marketing consent.
+* **Subscription category:** lets contacts who unsubscribe leave one category instead of all marketing emails. The default is **No category**.
+* **Language:** the language of the texts eMarketeer adds to the email, such as **Unsubscribe** in the footer.
+
+<div data-with-frame="true" align="left"><img src="../../.gitbook/assets/basics-creating-ai-email-settings-type.png" alt="Email Settings with reply-to address, email type set to Marketing, subscription category and language"></div>
+
+* **Instructions to eMMa (optional):** rules eMMa follows every time she writes or changes this email, for example "Use a playful tone. Never use emojis."
+
+<div data-with-frame="true" align="left"><img src="../../.gitbook/assets/basics-creating-ai-email-settings-emma-instructions.png" alt="The Instructions to eMMa field in Email Settings"></div>
 
 Click **Save**.
 {% endstep %}

@@ -29,5 +29,9 @@ basics-creating-form-new.md
 {% content-ref url="basics-creating-sms.md" %}
 basics-creating-sms.md
 {% endcontent-ref %}
+
+{% content-ref url="basics-creating-ai-email.md" %}
+basics-creating-ai-email.md
+{% endcontent-ref %}
 {% endcolumn %}
 {% endcolumns %}
