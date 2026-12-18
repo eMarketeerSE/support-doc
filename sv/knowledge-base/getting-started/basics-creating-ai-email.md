@@ -31,10 +31,6 @@ Den här guiden visar hur du skapar en e-post i den nya e-postredigeraren och l�
 
 Den nya redigeraren bygger e-posten av färdiga block i ditt varumärkes färger, typsnitt och logotyp. eMMa kan skriva e-posten utifrån några rader, en webbsida eller en fil, eller så bygger du den själv.
 
-{% hint style="info" %}
-AI-e-post är i beta. Om du inte ser **AI Email (Beta)** under **Add Component** är ditt konto inte med i betan än.
-{% endhint %}
-
 ## Innan du börjar
 
 * **En kampanj.** Du skapar e-posten i en kampanj. Se [Så här skapar du en ny kampanj](create-new-campaign.md).

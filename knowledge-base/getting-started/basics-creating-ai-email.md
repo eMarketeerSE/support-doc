@@ -31,10 +31,6 @@ This guide shows you how to create an email in the new email editor and let eMMa
 
 The new editor builds the email from ready-made blocks in your brand's colours, fonts and logo. eMMa can write the email from a few lines, a web page or a file, or you can build it yourself.
 
-{% hint style="info" %}
-AI email is in beta. If you don't see **AI Email (Beta)** under **Add Component**, your account isn't part of the beta yet.
-{% endhint %}
-
 ## Before you start
 
 * **A campaign.** You create the email in a campaign. See [How to create a new campaign](create-new-campaign.md).
