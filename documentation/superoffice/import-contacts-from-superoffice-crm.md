@@ -20,6 +20,10 @@ When you import SuperOffice CRM contacts into eMarketeer, you can skip or includ
 * If the checkbox is selected, only contacts with the e-marketing switch on are imported.
 * If the checkbox is not selected, all contacts in the selection or project are imported.
 
+## Large selections
+
+When you send to a large selection or project, the send wizard shows the import's progress, for example "15 000 of 32 447". You don't have to wait for it: click **Send**, and the message goes out when the import is done. A notification tells you the result.
+
 ## How contacts are identified
 
 Imported contacts are identified in eMarketeer by their primary email address, not by the SuperOffice Contact ID. If the email is not already in eMarketeer, a new contact card is created using that email as the identifier.

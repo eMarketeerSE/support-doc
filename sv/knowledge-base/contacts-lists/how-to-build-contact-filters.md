@@ -86,11 +86,11 @@ Flera massåtgärder låter dig uppdatera varje kontakt i filtret samtidigt. Mar
 
 ### Sätt ett segment som mottagare
 
-För att skicka till kontakterna i ett segment:
+Så här skickar du ett e-postmeddelande eller SMS till kontakterna i ett segment:
 
-1. Gå till utskicksalternativen för din e-post, där du lägger till mottagare.
-2. Välj "eMarketeer contact data base".
-3. Klicka på "contact filter".
-4. I rullgardinen, välj det segment du vill skicka till. Filtret måste vara sparat som ett segment för att synas här.
+1. Starta utskicket från kampanjen. Se [Så här skickar du en e-post](../getting-started/basics-send-email.md).
+2. Under **Choose Source**, välj **eMarketeer Contact Database**.
+3. Under **Choose selection type**, välj **Segment**.
+4. Välj det segment du vill skicka till. Bara sparade segment visas här.
 
-Varje kontakt som matchar segmentet vid sändningstillfället tar emot e-posten.
+Varje kontakt som matchar segmentet vid sändningstillfället får utskicket.

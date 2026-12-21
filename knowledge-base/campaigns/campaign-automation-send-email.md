@@ -18,6 +18,8 @@ The Send email automation is a [campaign automation](campaign-automations.md) th
 
 The email must already exist. You can't create an email from the automation.
 
+The automation follows your contacts' marketing consent, the same way a manual send-out does. It never sends the email to contacts who have withdrawn their marketing consent or unsubscribed. If **Consent settings** under **Account settings › Compliance** require consent, contacts without marketing consent don't get it either. To send an email regardless of marketing consent, use a [transactional email](../../documentation/email-sms/transactional-sendouts.md).
+
 ## Trigger
 
 Choose the component and event that run the automation under **When this happens**. See [Choose the trigger](campaign-automations.md#choose-the-trigger).

@@ -20,6 +20,10 @@ När du importerar kontakter från SuperOffice CRM till eMarketeer kan du hoppa 
 * Om kryssrutan är markerad importeras endast kontakter med e-marknadsföringsbrytaren på.
 * Om kryssrutan inte är markerad importeras alla kontakter i Selection eller projektet.
 
+## Stora urval
+
+När du skickar till en stor Selection eller ett stort projekt visar utskicksguiden hur långt importen har kommit, till exempel "15 000 of 32 447". Du behöver inte vänta på den: klicka på **Send**, så går utskicket iväg när importen är klar. En notis berättar hur det gick.
+
 ## Hur kontakter identifieras
 
 Importerade kontakter identifieras i eMarketeer via sin primära e-postadress, inte via Contact ID i SuperOffice. Om e-postadressen inte redan finns i eMarketeer skapas ett nytt kontaktkort med den e-postadressen som identifierare.

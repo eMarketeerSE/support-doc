@@ -18,6 +18,8 @@ Automatiseringen Send email är en [kampanjautomatisering](campaign-automations.
 
 E-postmeddelandet måste redan finnas. Du kan inte skapa ett e-postmeddelande från automatiseringen.
 
+Automatiseringen följer dina kontakters marknadsföringssamtycke, på samma sätt som ett manuellt utskick. Den skickar aldrig e-postmeddelandet till kontakter som har återkallat sitt marknadsföringssamtycke eller avprenumererat. Om **Samtyckesinställningar** under **Kontoinställningar › Regelefterlevnad** kräver samtycke får kontakter utan marknadsföringssamtycke det inte heller. Använd ett [transaktionellt e-postmeddelande](../../documentation/email-sms/transactional-sendouts.md) om du vill skicka oavsett marknadsföringssamtycke.
+
 ## Utlösare
 
 Välj den komponent och händelse som kör automatiseringen under **When this happens**. Se [Välj utlösare](campaign-automations.md#valj-utlosare).

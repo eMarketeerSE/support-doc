@@ -75,6 +75,8 @@ Second, select **Contact List**.
 
 <div data-with-frame="true" align="left"><img src="../../.gitbook/assets/basics-send-email-recipient-source-contact-list.png" alt="Selection types with Contact List highlighted"></div>
 
+To send to a saved segment instead, select **Segment**. See [Set a segment as a recipient](../contacts-lists/how-to-build-contact-filters.md#set-a-segment-as-a-recipient).
+
 Third, choose your contact list in the dropdown and click **Add this List**.
 
 <div data-with-frame="true" align="left"><img src="../../.gitbook/assets/basics-send-email-contact-list-dropdown-add.png" alt="Contact list dropdown with a list chosen and the Add this List button"></div>

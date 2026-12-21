@@ -75,6 +75,8 @@ Välj sedan **Contact List**.
 
 <div align="left" data-with-frame="true"><img src="../../.gitbook/assets/basics-send-email-recipient-source-contact-list.png" alt="Urvalstyper med Contact List markerat"></div>
 
+Om du vill skicka till ett sparat segment i stället, välj **Segment**. Se [Sätt ett segment som mottagare](../contacts-lists/how-to-build-contact-filters.md).
+
 Välj till sist din kontaktlista i rullgardinsmenyn och klicka på **Add this List**.
 
 <div align="left" data-with-frame="true"><img src="../../.gitbook/assets/basics-send-email-contact-list-dropdown-add.png" alt="Rullgardinsmeny för kontaktlista med en vald lista och knappen Add this List"></div>

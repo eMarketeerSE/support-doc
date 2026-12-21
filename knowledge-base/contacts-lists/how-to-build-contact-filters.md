@@ -86,11 +86,11 @@ Several bulk actions let you update every contact in the filter at once. Select 
 
 ### Set a segment as a recipient
 
-To send to the contacts in a segment:
+To send an email or SMS to the contacts in a segment:
 
-1. Go to the send-out options for your email, where you add recipients.
-2. Choose "eMarketeer contact data base."
-3. Click "contact filter."
-4. In the drop-down, choose the segment you want to send to. The filter must be saved as a segment to appear here.
+1. Start the send-out from the campaign. See [How to send an email](../getting-started/basics-send-email.md).
+2. Under **Choose Source**, select **eMarketeer Contact Database**.
+3. Under **Choose selection type**, select **Segment**.
+4. Choose the segment you want to send to. Only saved segments appear here.
 
-Every contact that matches the segment at send time receives the email.
+Every contact that matches the segment at send time receives the message.
