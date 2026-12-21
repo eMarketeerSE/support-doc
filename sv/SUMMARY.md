@@ -12,6 +12,7 @@
   * [Skapa din första SMS](knowledge-base/getting-started/basics-creating-sms.md)
   * [Så här skickar du en e-post](knowledge-base/getting-started/basics-send-email.md)
 * [Kontoinställning](getting-started/account-setup.md)
+  * [Skapa ditt varumärke](getting-started/brands.md)
   * [Lägg till e-postdomän](knowledge-base/email-deliverability/authorize-email-domain.md)
   * [Webbplatsintegrering](getting-started/website-integration.md)
   * [Redigera din profil](getting-started/edit-your-profile.md)

@@ -12,6 +12,7 @@
   * [Creating your first SMS](knowledge-base/getting-started/basics-creating-sms.md)
   * [How to send an email](knowledge-base/getting-started/basics-send-email.md)
 * [Account setup](getting-started/account-setup.md)
+  * [Set up your brand](getting-started/brands.md)
   * [Add Email domain](knowledge-base/email-deliverability/authorize-email-domain.md)
   * [Website integration](getting-started/website-integration.md)
   * [Edit your profile](getting-started/edit-your-profile.md)

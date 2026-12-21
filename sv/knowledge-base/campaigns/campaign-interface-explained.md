@@ -8,13 +8,15 @@ description: >-
 
 Den här artikeln beskriver kampanjgränssnittet, med fokus på vyn Components.
 
-Överst på kampanjsidan finns kampanjens namn, beskrivning och taggar, följt av flikar för kampanjens olika vyer. Lägg till nya komponenter med **Add Component** i vyn Components.
+Överst på kampanjsidan finns kampanjens namn, varumärke, beskrivning och taggar, följt av flikar för kampanjens olika vyer. Lägg till nya komponenter med **Add Component** i vyn Components.
 
 För att byta namn på kampanjen klickar du på namnet. När du håller muspekaren över namnet visas en redigeringsikon och texten **Rename campaign**. Skriv det nya namnet och tryck på Enter, eller klicka utanför namnet, för att spara.
 
+Bredvid kampanjnamnet visas kampanjens varumärke. Om du vill ändra det klickar du på det och väljer ett annat varumärke. Ändringen sparas direkt. E-post som redan finns i kampanjen behåller sitt utseende, och ny e-post använder det nya varumärket. En kampanj utan varumärke visar **No brand**. Se [Skapa ditt varumärke](../../getting-started/brands.md).
+
 Komponenter utgör innehållet i din kampanj. Det finns fyra komponenttyper: [Emails](../getting-started/basics-creating-email.md), [Forms](../getting-started/basics-creating-form-new.md), [SMS](../getting-started/basics-creating-sms.md) och [Landing pages](../developer-advanced/creating-first-webpage.md), plus en underkomponent, Mobile apps.
 
-<div data-with-frame="true" align="left"><img src="../../.gitbook/assets/campaign-interface-explained-campaign-components-view.png" alt="Kampanjsidan med fliken Components öppen och fyra komponentkort"></div>
+<div data-with-frame="true" align="left"><img src="../../.gitbook/assets/campaign-interface-explained-campaign-components-view-brand.png" alt="Kampanjsidan med varumärkeslistan bredvid kampanjnamnet markerad, och kampanjens vyer, ett komponentkort och dess ikoner numrerade 1 till 3"></div>
 
 ## 1. Kampanjvyer
 

@@ -20,6 +20,14 @@ Fill out your corporate contact information and upload your logo under **Account
 {% endstep %}
 
 {% step %}
+### Set up your brand
+
+Create a brand with your logo, colours and fonts. AI emails, email templates and eMMa use it to give your emails your look.
+
+[Set up your brand](brands.md)
+{% endstep %}
+
+{% step %}
 ### Invite users
 
 Add everyone on your team who needs access to eMarketeer. Each person gets their own login, and you control their permissions during the invite.

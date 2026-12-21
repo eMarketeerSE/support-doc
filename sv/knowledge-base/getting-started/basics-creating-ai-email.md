@@ -34,7 +34,7 @@ Den nya redigeraren bygger e-posten av färdiga block i ditt varumärkes färger
 ## Innan du börjar
 
 * **En kampanj.** Du skapar e-posten i en kampanj. Se [Så här skapar du en ny kampanj](create-new-campaign.md).
-* **Ett varumärke.** Varje AI-e-post får utseendet från ett varumärke. Öppna **Brands** i menyn och klicka på **New brand**. Skapa varumärket från din webbplats, så läser eMarketeer in din logotyp, dina färger och typsnitt, eller skapa det från grunden. Klicka sedan på **Save brand**.
+* **Ett varumärke.** Varje AI-e-post får utseendet från ett varumärke. Öppna **Brands** i menyn och klicka på **New brand**. Skapa varumärket från din webbplats, så läser eMarketeer in din logotyp, dina färger och typsnitt, eller skapa det från grunden. Klicka sedan på **Save brand**. Se [Skapa ditt varumärke](../../getting-started/brands.md).
 * **AI-krediter.** När eMMa skriver eller ändrar e-posten används AI-krediter, och hon behöver minst 20 för att börja. Att skriva e-posten själv är gratis. Se [Krediter](../account-admin/credits.md).
 
 {% stepper %}

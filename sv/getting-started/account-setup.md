@@ -20,6 +20,14 @@ Fyll i dina företagskontaktuppgifter och ladda upp din logotyp under **Konto �
 {% endstep %}
 
 {% step %}
+### Skapa ditt varumärke
+
+Skapa ett varumärke med din logotyp, dina färger och typsnitt. AI-e-post, e-postmallar och eMMa använder det för att ge din e-post ditt utseende.
+
+[Skapa ditt varumärke](brands.md)
+{% endstep %}
+
+{% step %}
 ### Bjud in användare
 
 Lägg till alla i ditt team som behöver tillgång till eMarketeer. Varje person får sin egen inloggning och du styr deras behörigheter under inbjudningsprocessen.

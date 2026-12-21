@@ -10,7 +10,7 @@ Create a campaign as the container for the emails, forms, and landing pages you 
 
 A campaign groups related components, so creating one is usually the first step for a new piece of work in eMarketeer.
 
-<div align="left" data-with-frame="true"><img src="../../.gitbook/assets/create-new-campaign-new-campaign-dialog.png" alt="New Campaign dialog with the Campaigns menu item, New Campaign button, Campaign name field and Create button numbered 1 to 4"></div>
+<div align="left" data-with-frame="true"><img src="../../.gitbook/assets/create-new-campaign-new-campaign-dialog-brand.png" alt="New Campaign dialog with the Campaigns menu item, New Campaign button, Campaign name field, Brand list and Create button numbered 1 to 5"></div>
 
 {% stepper %}
 {% step %}
@@ -31,6 +31,12 @@ The name identifies the campaign inside eMarketeer and is never shown to your co
 {% hint style="info" %}
 **Note:** The Campaign name is also used by the [web tracker](../../documentation/web-tracker/) to identify which campaign email traffic to your website originates from.
 {% endhint %}
+{% endstep %}
+
+{% step %}
+### Choose a brand
+
+Under **Brand**, pick the brand that new emails in the campaign use. Your default brand is preselected. A campaign doesn't need a brand, but AI emails do. See [Set up your brand](../../getting-started/brands.md).
 {% endstep %}
 
 {% step %}

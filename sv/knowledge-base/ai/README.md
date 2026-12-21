@@ -27,5 +27,9 @@ README.md
 {% content-ref url="../account-admin/credits.md" %}
 credits.md
 {% endcontent-ref %}
+
+{% content-ref url="../../getting-started/brands.md" %}
+brands.md
+{% endcontent-ref %}
 {% endcolumn %}
 {% endcolumns %}

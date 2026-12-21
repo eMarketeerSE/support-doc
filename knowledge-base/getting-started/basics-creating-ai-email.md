@@ -34,7 +34,7 @@ The new editor builds the email from ready-made blocks in your brand's colours, 
 ## Before you start
 
 * **A campaign.** You create the email in a campaign. See [How to create a new campaign](create-new-campaign.md).
-* **A brand.** Every AI email takes the look of a brand. Open **Brands** in the menu and click **New brand**. Create the brand from your website, and eMarketeer reads your logo, colours and fonts, or create it from scratch. Then click **Save brand**.
+* **A brand.** Every AI email takes the look of a brand. Open **Brands** in the menu and click **New brand**. Create the brand from your website, and eMarketeer reads your logo, colours and fonts, or create it from scratch. Then click **Save brand**. See [Set up your brand](../../getting-started/brands.md).
 * **AI credits.** Letting eMMa write or change the email uses AI credits, and she needs at least 20 to start. Writing the email yourself is free. See [Credits](../account-admin/credits.md).
 
 {% stepper %}

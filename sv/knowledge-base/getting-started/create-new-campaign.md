@@ -10,7 +10,7 @@ Skapa en kampanj som behållare för de e-postmeddelanden, formulär och landnin
 
 En kampanj samlar relaterade komponenter, så att skapa en är oftast första steget för ett nytt arbete i eMarketeer.
 
-<div align="left" data-with-frame="true"><img src="../../.gitbook/assets/create-new-campaign-new-campaign-dialog.png" alt="Dialogrutan New Campaign med menyalternativet Campaigns, knappen New Campaign, fältet Campaign name och knappen Create numrerade 1 till 4"></div>
+<div align="left" data-with-frame="true"><img src="../../.gitbook/assets/create-new-campaign-new-campaign-dialog-brand.png" alt="Dialogrutan New Campaign med menyalternativet Campaigns, knappen New Campaign, fältet Campaign name, listan Brand och knappen Create numrerade 1 till 5"></div>
 
 Skapa en kampanj
 
@@ -24,7 +24,11 @@ Om du vill att den nya kampanjen ska ligga i en befintlig mapp, navigera till de
 
 Namnet identifierar kampanjen inom eMarketeer och visas aldrig för dina kontakter. Du kan också lägga till en valfri beskrivning och taggar. Båda är bara interna.
 
-### 4. Klicka på \[Create] i dialogrutan
+### 4. Välj ett varumärke
+
+Under **Brand** väljer du det varumärke som ny e-post i kampanjen använder. Ditt standardvarumärke är förvalt. En kampanj behöver inget varumärke, men AI-e-post gör det. Se [Skapa ditt varumärke](../../getting-started/brands.md).
+
+### 5. Klicka på \[Create] i dialogrutan
 
 Detta skapar kampanjen och öppnar dess tomma komponentsida.
 

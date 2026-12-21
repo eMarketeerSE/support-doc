@@ -8,13 +8,15 @@ description: >-
 
 This article describes the campaign interface, with a focus on the Components view.
 
-At the top of the campaign page are the campaign name, description and tags, followed by tabs for the different views of the campaign. Add new components with **Add Component** in the Components view.
+At the top of the campaign page are the campaign name, brand, description and tags, followed by tabs for the different views of the campaign. Add new components with **Add Component** in the Components view.
 
 To rename the campaign, click its name. When you hover over the name, an edit icon and the text **Rename campaign** show that you can change it. Type the new name, then press Enter or click outside the name to save it.
 
+Next to the campaign name is the campaign's brand. To change it, click it and pick another brand. The change is saved at once. Emails already in the campaign keep their look, and new emails use the new brand. A campaign without a brand shows **No brand**. See [Set up your brand](../../getting-started/brands.md).
+
 Components make up the content of your campaign. There are four component types: [Emails](../getting-started/basics-creating-email.md), [Forms](../getting-started/basics-creating-form-new.md), [SMS](../getting-started/basics-creating-sms.md), and [Landing pages](../developer-advanced/creating-first-webpage.md), plus one sub-component, Mobile apps.
 
-<div data-with-frame="true" align="left"><img src="../../.gitbook/assets/campaign-interface-explained-campaign-components-view.png" alt="Campaign page with the Components tab open, showing four component cards"></div>
+<div data-with-frame="true" align="left"><img src="../../.gitbook/assets/campaign-interface-explained-campaign-components-view-brand.png" alt="Campaign page with the brand list next to the campaign name boxed, and the campaign views, a component card and its icons numbered 1 to 3"></div>
 
 ## 1. Campaign views
 
