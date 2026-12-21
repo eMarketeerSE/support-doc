@@ -1,5 +1,5 @@
 ---
-icon: sparkles
+icon: robot
 description: Fråga eMMa, eMarketeers AI-assistent, skriv e-post med AI och koppla din egen AI-assistent till eMarketeer.
 page-type: overview
 ---
