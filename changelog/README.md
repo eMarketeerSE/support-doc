@@ -23,6 +23,43 @@ layout:
 # Product updates
 
 {% updates format="full" %}
+{% update date="2026-12-18" tags="new-release,feature,improvement,fix" %}
+## AI in eMarketeer: eMMa, AI emails and brands
+
+eMarketeer's AI features are now on in every account. Ask eMMa, our AI assistant, about your marketing, let her write your emails in the new email editor, and give every email your look with brands. This post also lists the other updates released since the December 11 post.
+
+AI features use AI credits. See [Credits](https://app.gitbook.com/s/0ywqCs3au1x0DqPhEJTR/guides/account-admin/credits). To get started, see [AI](https://app.gitbook.com/s/0ywqCs3au1x0DqPhEJTR/guides/ai).
+
+### eMMa, your AI assistant
+
+* Click the sparkle icon in the top bar to ask eMMa about your contacts, campaigns, emails, forms, journeys and reports. Write the way you would ask a colleague. See [Getting started with eMMa](https://app.gitbook.com/s/0ywqCs3au1x0DqPhEJTR/guides/ai/getting-started-with-emma).
+* eMMa can also do some of the work for you, for example save a segment, create a campaign, write a note on a contact card or open and close a form. She works with your permissions and never sends an email until you approve it in the chat.
+* **Ask eMMa** is also in the help menu, on email reports and on journeys.
+* On the Operational Report, the **What changed this week?** card has eMMa compare this week with last week.
+
+### AI email
+
+AI email is a new campaign component that eMMa can build and edit for you. It is the first eMarketeer component you can create with AI. Add it to a campaign with **Add Component** on the campaign page, or ask eMMa to draft it from the chat. See [Creating your first AI email](https://app.gitbook.com/s/0ywqCs3au1x0DqPhEJTR/getting-started/campaign-basics/basics-creating-ai-email).
+
+### Brands
+
+A brand holds your company's look: your logo, colours and fonts, and email templates. Campaigns and AI emails use a brand, so your emails match your website without extra design work. Find it under **Brands** in the menu, and create a brand from your website or from scratch. See [Set up your brand](https://app.gitbook.com/s/0ywqCs3au1x0DqPhEJTR/getting-started/account-setup/brands).
+
+### Company research
+
+* Click **Research with AI** in a company card to let AI look the company up. It finds what the company does, key people, financials and buying signals such as recent news. This uses AI credits.
+
+### Turn off AI for your account
+
+* Admins can turn off all AI features for their account in **Account settings** › **AI**. A second switch stops AI tools such as Claude or ChatGPT from connecting to the account. Both are on by default. When AI is off, AI buttons are greyed out. Emails, brands and research that AI already made are kept.
+
+### Other updates since December 11
+
+* **MFA:** if a company you belong to requires MFA, you set it up the first time you log in with email and password. You can't skip it. Logins through SuperOffice or Microsoft aren't asked, because they handle MFA themselves. **Activate MFA** and the MFA switch in **My Profile** apply to your email and password login. See [Multi-factor authentication](https://app.gitbook.com/s/0ywqCs3au1x0DqPhEJTR/references/references/accounts-auth/multi-factor-authentication).
+* **SuperOffice:** a SuperOffice selection or project of any size imports in one go. The send wizard shows the import's progress. You can click Send before the import is done, and the email goes out when it finishes. See [Import contacts from SuperOffice CRM](https://app.gitbook.com/s/0ywqCs3au1x0DqPhEJTR/integrations/superoffice/import-contacts-from-superoffice-crm).
+* **Automation emails:** these now follow your account's consent settings, the same as manual sendouts. If the account blocks contacts with no marketing consent, those contacts don't get automation emails either.
+{% endupdate %}
+
 {% update date="2026-12-11" tags="feature,improvement,fix" %}
 ## Updates since the November release
 
