@@ -120,6 +120,8 @@
   * [Traffic Analyzer](knowledge-base/dashboards/traffic-analyzer.md)
   * [Operational Report](knowledge-base/dashboards/operational-report.md)
   * [Email Health Dashboard](knowledge-base/email-deliverability/emailhealthdashboard.md)
+* [AI](knowledge-base/ai/README.md)
+  * [Getting started with eMMa](knowledge-base/ai/getting-started-with-emma.md)
 * [Account settings](knowledge-base/account-admin/README.md)
   * [How to invite users to your account (administrator)](knowledge-base/account-admin/invite-user-account.md)
   * [User guide: Enable Multi Factor Login](knowledge-base/account-admin/user-accounts.md)

@@ -120,6 +120,8 @@
   * [Trafikanalysator](knowledge-base/dashboards/traffic-analyzer.md)
   * [Operativ rapport](knowledge-base/dashboards/operational-report.md)
   * [E-posthälsa](knowledge-base/email-deliverability/emailhealthdashboard.md)
+* [AI](knowledge-base/ai/README.md)
+  * [Kom igång med eMMa](knowledge-base/ai/getting-started-with-emma.md)
 * [Kontoinställningar](knowledge-base/account-admin/README.md)
   * [Så bjuder du in användare till ditt konto (administratör)](knowledge-base/account-admin/invite-user-account.md)
   * [Användarguide: Aktivera Multi-Factor-inloggning](knowledge-base/account-admin/user-accounts.md)
