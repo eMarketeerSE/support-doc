@@ -15,14 +15,6 @@ icon: hand-wave
 
 
 
-{% hint style="success" icon="circle-plus" %}
-The latest product updates are in the changelog — new features, improvements, and fixes with every release.
-
-<a href="https://app.gitbook.com/o/1JdVdPfmES6QvXxigQJW/s/R2AVUzAq8nYYHcGZOcNU/" class="button secondary">View product updates</a>
-{% endhint %}
-
-
-
 
 
 ## Getting started

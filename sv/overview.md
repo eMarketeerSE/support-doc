@@ -15,12 +15,6 @@ Hitta allt du behöver för att få ut det mesta av eMarketeer. &#x20;
 
 
 
-{% hint style="success" icon="circle-plus" %}
-De senaste produktuppdateringarna finns i ändringsloggen — nya funktioner, förbättringar och fixar med varje version.
-
-<a href="https://app.gitbook.com/o/1JdVdPfmES6QvXxigQJW/s/R2AVUzAq8nYYHcGZOcNU/" class="button secondary">Visa produktuppdateringar</a>
-{% endhint %}
-
 ## Kom igång
 
 Ny på eMarketeer? De här guiderna täcker grunderna — din första e-post, din första kampanj och den första kontoinställningen.
