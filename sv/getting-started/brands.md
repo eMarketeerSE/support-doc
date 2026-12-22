@@ -71,9 +71,32 @@ På fliken **Look** anger du hur varumärkets e-post ser ut.
 
 Varje varumärke har sina egna e-postmallar på fliken **Templates**.
 
-Mallar håller olika typer av e-post enhetliga, till exempel nyhetsbrev eller eventinbjudningar. En mall kan till exempel se till att sidhuvud och sidfot inte ändras, eller styra eMMa mot de blocktyper du föredrar.
+Mallar håller olika typer av e-post enhetliga, till exempel nyhetsbrev eller eventinbjudningar. En mall är en uppsättning block — delarna som en e-post byggs av, till exempel ett header-, ett stories- eller ett footer-block — i en fast ordning.
 
 När du skapar en AI-e-post med det varumärket visas dess mallar under **Start from**. Se [Skapa din första AI-e-post](../knowledge-base/getting-started/basics-creating-ai-email.md).
+
+### Så använder eMMa en mall
+
+När en e-post utgår från en mall behåller eMMa mallens block: samma blocktyper, i samma ordning. Hon skriver in din brief i de blocken som nytt innehåll, i stället för att byta ut dem mot andra block. Block som du inte har fäst eller låst har ingen särskild vikt. eMMa behåller dem för att mallen definierar dem, inte för att hon poängsätter dem.
+
+Hon ändrar strukturen bara när briefen kräver det:
+
+* Hon lägger till ett block bara om briefen har innehåll som inget av de befintliga blocken kan rymma.
+* Hon tar bort ett block bara om briefen inte lämnar något att lägga i det.
+* Hon gör en strukturell ändring när du ber om det, till exempel "ta bort FAQ:n" eller "gör om stories-blocken till ett features-block".
+
+eMMa väljer blocktyper fritt bara när e-posten är tom och det inte finns någon mall. Då väljer hon från hela blockbiblioteket, utifrån din brief, ditt kontos kontext och dina AI-instruktioner.
+
+### Fäst och lås block
+
+Att fästa och låsa block styr vad eMMa får ändra:
+
+* **Fästa block** stannar där de är. eMMa lägger bara till nya block mellan de översta och nedersta fästa blocken, aldrig utanför dem.
+* **Låsta block** kan inte redigeras av eMMa. De förblir exakt som de är.
+
+Du fäster eller låser från e-postens över- och underkant och inåt. Du kan fästa eller låsa det översta blocket, det nedersta blocket och alla block som ligger intill ett som redan är fäst eller låst.
+
+### Vem kan hantera mallar
 
 Administratörer och utvecklare kan skapa, redigera, kopiera och ta bort mallar, och kopiera en mall till ett annat varumärke. Andra användare kan bara se dem.
 

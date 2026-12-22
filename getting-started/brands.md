@@ -71,9 +71,32 @@ On the **Look** tab, you set how the brand's emails look.
 
 Each brand has its own email templates on the **Templates** tab.
 
-Templates keep different types of emails consistent, such as newsletters or event invitations. For example, a template can make sure the header and footer aren't changed, or steer eMMa towards the block types you prefer.
+Templates keep different types of emails consistent, such as newsletters or event invitations. A template is a set of blocks — the parts an email is built from, such as a header, a stories block or a footer — in a fixed order.
 
 When you create an AI email with that brand, its templates show under **Start from**. See [Creating your first AI email](../knowledge-base/getting-started/basics-creating-ai-email.md).
+
+### How eMMa uses a template
+
+When an email starts from a template, eMMa keeps the template's blocks: the same block types, in the same order. She writes your brief into those blocks as new content, instead of swapping them for other blocks. Blocks you haven't pinned or locked carry no special weighting. eMMa keeps them because the template defines them, not because she scores them.
+
+She changes the structure only when the brief calls for it:
+
+* She adds a block only if the brief has content that none of the existing blocks can hold.
+* She removes a block only if the brief leaves nothing to put in it.
+* She makes a structural change when you ask for one, for example "remove the FAQ" or "turn the stories into a features block".
+
+eMMa chooses block types freely only when the email is empty and there is no template. Then she picks from the whole block library, guided by your brief, your account's context and your AI instructions.
+
+### Pin and lock blocks
+
+Pinning and locking blocks controls what eMMa may change:
+
+* **Pinned blocks** stay where they are. eMMa adds new blocks only between the top and bottom pinned blocks, never outside them.
+* **Locked blocks** can't be edited by eMMa. They stay exactly as they are.
+
+You pin or lock from the top and bottom of the email inward. You can pin or lock the top block, the bottom block, and any block next to one that is already pinned or locked.
+
+### Who can manage templates
 
 Administrators and Developers can create, edit, copy and delete templates, and copy a template to another brand. Other users can only see them.
 
