@@ -56,6 +56,8 @@ Avmarkera de intressen du vill ta bort. Om kontakten har ett externt ID uppdater
 
 Lägger till kontakten i ett projekt du anger när du skapar automatiseringen. Du kan också välja en **Project member function**, till exempel Invited, Registered eller Attended. Om kontakten redan finns i projektet uppdateras funktionen. Om du inte väljer någon funktion ändras inte kontaktens funktion.
 
+Om funktionslistan i SuperOffice använder grupper (inställningen **Use groups and headings** i SuperOffice) visas funktionerna i mappar. Funktioner som inte ligger i någon grupp visas först. Klicka på en mapp för att se dess funktioner.
+
 ### Remove from project
 
 Tar bort kontakten från ett projekt du anger när du skapar automatiseringen.

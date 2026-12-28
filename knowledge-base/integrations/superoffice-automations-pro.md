@@ -56,6 +56,8 @@ Check the interests you want to unset. If the contact has an external ID, the in
 
 Adds the contact to a project you specify when setting up the automation. You can also choose a **Project member function**, such as Invited, Registered or Attended. If the contact is already in the project, their function is updated. If you don't choose a function, the contact's function is not changed.
 
+If your SuperOffice function list uses groups (the **Use groups and headings** setting in SuperOffice), the functions show in folders. Functions that aren't in a group come first. Click a folder to see its functions.
+
 ### Remove from project
 
 Removes the contact from a project you specify when setting up the automation.
